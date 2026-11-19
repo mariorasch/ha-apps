@@ -1,25 +1,29 @@
+# 1.0.47
+
+Update nginx
+
 # 1.0.46
 
 - Migrate s6 user bundles
 - Update to [Vaultwarden](https://github.com/dani-garcia/vaultwarden) 1.37.5
-- Add Dev Container.
+- Add Dev Container
 
 # 1.0.45
 
-- Revert migration of s6 user bundles.
-- Update AppArmor.
+- Revert migration of s6 user bundles
+- Update AppArmor
 
 # 1.0.44
 
-Update AppArmor.
+Update AppArmor
 
 # 1.0.43
 
-Update AppArmor.
+Update AppArmor
 
 # 1.0.42
 
-Update AppArmor.
+Update AppArmor
 
 # 1.0.41
 
