@@ -5,6 +5,6 @@
 # =============================================================================
 
 bashio::net.wait_for 80
-bashio::log.info "Starting nginx $(nginx -v 2>&1)..."
+bashio::log.info 'Starting nginx version $(dpkg-query -W -f='${Version}' nginx)...'
 
 exec nginx
