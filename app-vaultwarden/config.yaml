@@ -1,6 +1,6 @@
 ---
 name: Vaultwarden
-version: "1.0.48"
+version: "1.0.49"
 slug: vaultwarden
 description: Open source password management solution based on Vaultwarden
 url: https://github.com/mariorasch/ha-apps/tree/main/app-vaultwarden

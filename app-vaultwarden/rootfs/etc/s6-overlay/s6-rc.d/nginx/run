@@ -4,7 +4,12 @@
 # Start nginx.
 # =============================================================================
 
+declare nginx_version
+
 bashio::net.wait_for 80
-bashio::log.info 'Starting nginx version $(dpkg-query -W -f='${Version}' nginx)...'
+
+nginx_version=$(dpkg-query -W -f='${Version}' nginx)
+
+bashio::log.info "Starting nginx version ${nginx_version}..."
 
 exec nginx

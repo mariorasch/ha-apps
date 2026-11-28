@@ -74,7 +74,7 @@ if bashio::config.has_value 'request_size_limit'; then
 fi
 
 # Run the Vaultwarden server
-bashio::log.info 'Starting Vaultwarden server...'
+bashio::log.info "Starting Vaultwarden server..."
 
 cd /opt || bashio::exit.nok
 
