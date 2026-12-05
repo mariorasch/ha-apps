@@ -1,3 +1,7 @@
+# 1.0.50
+
+Update nginx
+
 # 1.0.49
 
 Update nginx
