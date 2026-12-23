@@ -8,6 +8,7 @@ declare admin_token
 declare log_level
 declare request_size_limit
 declare secret_key
+declare sqlite_version
 
 # Set defaults
 export DATA_FOLDER=/data
@@ -74,7 +75,9 @@ if bashio::config.has_value 'request_size_limit'; then
 fi
 
 # Run the Vaultwarden server
-bashio::log.info "Starting Vaultwarden server..."
+sqlite_version=$(dpkg-query -W -f='${Version}' sqlite3)
+
+bashio::log.info "Starting Vaultwarden server with SQLite version ${sqlite_version}..."
 
 cd /opt || bashio::exit.nok
 
