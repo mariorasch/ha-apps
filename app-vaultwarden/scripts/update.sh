@@ -27,7 +27,7 @@ if [ "$CURRENT_VAULTWARDEN_VERSION" = "$NEW_VAULTWARDEN_VERSION" ]; then
         exit 1
     fi
 else
-    CHANGELOG_MESSAGE="- Update to [Vaultwarden](https://github.com/dani-garcia/vaultwarden) $NEW_VAULTWARDEN_VERSION"
+    CHANGELOG_MESSAGE="Update to [Vaultwarden](https://github.com/dani-garcia/vaultwarden) $NEW_VAULTWARDEN_VERSION"
 fi
 
 # Extract current app version

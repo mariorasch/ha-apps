@@ -1,6 +1,10 @@
+# 1.0.52
+
+Print SQLite version on startup
+
 # 1.0.51
 
-- Update to [Vaultwarden](https://github.com/dani-garcia/vaultwarden) 1.38.0
+Update to [Vaultwarden](https://github.com/dani-garcia/vaultwarden) 1.38.0
 
 # 1.0.50
 
